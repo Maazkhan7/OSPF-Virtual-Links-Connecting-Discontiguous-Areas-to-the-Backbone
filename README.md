@@ -27,6 +27,8 @@ This lab creates exactly that problem, four areas where two of them have no path
 
 ## 🗺️ Network Topology
 
+![Network topology](images/topology.png)
+
 ```
    L1 10.1.1.1              L1 20.1.1.1              L1 30.1.1.1
    (Router ID)              (Router ID)              (Router ID)
@@ -241,6 +243,38 @@ O IA  192.168.2.0/24  [110/2]  via 2.1.1.1
 - Cisco Packet Tracer
 - Cisco IOS (Multi-Area OSPF, Virtual Links)
 - `show ip ospf virtual-links`, `show ip ospf neighbor`, `show ip ospf`, `show ip route`
+
+---
+
+## 📸 Screenshots
+
+**R1 OSPF neighbor**
+
+![R1 OSPF neighbor](images/01-r1-ospf-neighbor.png)
+
+**R2 OSPF neighbor**
+
+![R2 OSPF neighbor](images/02-r2-ospf-neighbor.png)
+
+**R3 OSPF neighbor**
+
+![R3 OSPF neighbor](images/03-r3-ospf-neighbor.png)
+
+**R1 IP route**
+
+![R1 IP route](images/04-r1-ip-route.png)
+
+**R2 OSPF process**
+
+![R2 OSPF process](images/05-r2-ospf-process.png)
+
+**R2 OSPF neighbor IP route**
+
+![R2 OSPF neighbor IP route](images/06-r2-ospf-neighbor-ip-route.png)
+
+**R3 OSPF neighbor IP route**
+
+![R3 OSPF neighbor IP route](images/07-r3-ospf-neighbor-ip-route.png)
 
 ---
 
